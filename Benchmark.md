@@ -1,5 +1,3 @@
-# Benchmark
-
 ## Result
 Conducted benchmark using the same benchmark files for JavaScript's clvm_tools and Python's clvm_tools.
 
